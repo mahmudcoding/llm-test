@@ -1,0 +1,101 @@
+1. Qisqacha umumiy xulosa
+Hukumat komissiyasining navbatdagi yig‘ilishida tadbirkorlar va ishtirokchilar tomonidan bir qator muammolar, takliflar va talablar ko‘tarildi. Yig‘ilishda asosiy masalalar sifatida yer uchastkalari bilan bog‘liq muammolar, "nobudgarchilik" masalasi, bojxona koridorlari, soliq masalalari, bank kreditlari, tibbiyot texnikasi va kafolatli xarid, kooperatsiya, yer kodeksi, nobudgarchilik undirish va sud amaliyoti muhokama qilindi.
+
+2. Yig‘ilishning umumiy tavsifi va konteksti
+Yig‘ilish Sergeli tumanida o‘tkazildi. Ishtirokchilar orasida Bosh prokuror o‘rinbosari, tuman hokimi, vazirlik mahkamasining mas’ul xodimlari bor edi. Yig‘ilishda tadbirkorlar va ishtirokchilar tomonidan ko‘tarilgan muammolar muhokama qilindi.
+
+3. Ko‘tarilgan masalalarning tizimlashtirilgan ro‘yxati
+- Yer uchastkalari bilan bog‘liq muammolar;
+- "Nobudgarchilik" masalasi;
+- Bojxona koridorlari;
+- Soliq masalalari;
+- Bank kreditlari;
+- Tibbiyot texnikasi va kafolatli xarid, kooperatsiya;
+- Yer kodeksi, nobudgarchilik undirish va sud amaliyoti.
+
+4. Asosiy muammolarning batafsil tahlili
+Yer uchastkalari bilan bog‘liq muammolar: Tadbirkorlar yer uchastkalarini sotib olishda va ulardan foydalanishda muammolarga duch kelmoqda. "Nobudgarchilik" masalasi: Qishloq xo‘jaligi boshqarmalari tomonidan nobudgarchilik undirish sud tartibida kiritilgan.
+
+5. Tadbirkorlar va ishtirokchilar tomonidan bildirilgan taklif hamda talablar
+Tadbirkorlar yer uchastkalari bilan bog‘liq muammolarni hal qilish, "nobudgarchilik" masalasini tartibga solish, bojxona koridorlari va soliq masalalarini soddalashtirish bo‘yicha takliflar bildirdilar.
+
+6. Tezkor, o‘rta muddatli va tizimli chora-tadbirlar
+- Yer uchastkalari bilan bog‘liq muammolarni hal qilish uchun tezkor chora-tadbirlar ko‘rish;
+- "Nobudgarchilik" masalasini tartibga solish bo‘yicha o‘rta muddatli chora-tadbirlar ishlab chiqish;
+- Bojxona koridorlari va soliq masalalarini soddalashtirish bo‘yicha tizimli chora-tadbirlar amalga oshirish.
+
+7. Mas’ul vazirlik va idoralar kesimidagi vazifalar
+Vazirliklar va idoralar yer uchastkalari bilan bog‘liq muammolarni hal qilish, "nobudgarchilik" masalasini tartibga solish, bojxona koridorlari va soliq masalalarini soddalashtirish bo‘yicha vazifalar belgilandi.
+
+8. Tizimli muammolar va xavf omillari
+Yer uchastkalari bilan bog‘liq muammolar, "nobudgarchilik" masalasi, bojxona koridorlari va soliq masalalari tizimli muammolarga aylanib, iqtisodiyotga salbiy ta’sir ko‘rsatmoqda.
+
+9. Umumiy strategik xulosalar
+Yer uchastkalari bilan bog‘liq muammolarni hal qilish, "nobudgarchilik" masalasini tartibga solish, bojxona koridorlari va soliq masalalarini soddalashtirish iqtisodiyotning rivojlanishi uchun muhim ahamiyatga ega.
+
+10. Yakuniy aniq tavsiyalar
+Yer uchastkalari bilan bog‘liq muammolarni hal qilish, "nobudgarchilik" masalasini tartibga solish, bojxona koridorlari va soliq masalalarini soddalashtirish bo‘yicha aniq tavsiyalar berildi.
+
+
+============================================================
+GENERATION INFO
+============================================================
+Model: llama3.3:70b
+Model family: Llama
+Model size: 42 GB
+Model context limit: 131072
+Transcript: transcripts/t2.txt
+
+Start time: 2026-06-03 17:17:53
+Finish time: 2026-06-03 17:24:10
+Total generation time: 6 min 17 sec
+
+Generated characters: 2947
+Characters per second: 7.80
+
+PROMPT / CONTEXT INFO
+Prompt characters: 44176
+Estimated prompt tokens: 14725
+Selected context size: 32768
+Max output tokens: 12000
+
+COMPUTE / HARDWARE INFO
+OS: Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39
+CPU: Cortex-X925
+Cortex-A725
+CPU physical cores: 20
+CPU logical cores: 20
+RAM total: 121.69 GB
+Disk total: 3754.97 GB
+Disk free before run: 846.66 GB
+GPU: NVIDIA GB10
+GPU memory total: 0 MB
+
+RESOURCE USAGE DURING GENERATION
+RAM used before run: 6.56 GB
+RAM used after run: 6.42 GB
+Average RAM used during run: 54.32 GB
+Peak RAM used during run: 57.35 GB
+
+GPU memory used before run: 0 MB
+GPU memory used after run: 0 MB
+Average GPU memory used during run: 0 MB
+Peak GPU memory used during run: 0 MB
+
+Average CPU usage during run: 6.69%
+Peak CPU usage during run: 100.00%
+
+Average GPU usage during run: 88.88%
+Peak GPU usage during run: 96.00%
+
+Average GPU power during run: 45.00 W
+Peak GPU power during run: 82.61 W
+
+OLLAMA SETTINGS
+Temperature: 0.1
+Top P: 0.8
+Keep alive: 0
+
+QUALITY WARNINGS
+Cyrillic detected: False
+Possible English report words detected: False

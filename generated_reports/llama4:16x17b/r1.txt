@@ -1,0 +1,105 @@
+Vazirlar Mahkamasi Hisobot
+
+Tahliliy Hisobot
+
+1. Kirish
+
+Ushbu hisobot O‘zbekiston Respublikasining Vazirlar Mahkamasi tomonidan tayyorgarlikka oid ko‘plab masalalarni o‘rganish va tahlil qilish bo‘yicha amalga oshirilgan ishlar to‘g‘risida ma’lumot beradi.
+
+2. Muammolarni Tahlil Qilish
+
+Tahlil jarayonida quyidagi muammolar aniqlangan:
+
+* Yer ajratish va undan foydalanish tartibi
+* Bojxona va logistika masalalari
+* Soliqqa oid muammolar
+* Ishlab chiqarish va sanoatdagi muammolar
+* Infratuzilma va energetika masalalari
+
+3. Tahlil Natijalari
+
+Tahlil natijalariga ko‘ra, quyidagi xulosalar chiqarilgan:
+
+* Yer ajratish va undan foydalanish tartibi tartibsizlikka uchragan
+* Bojxona va logistika masalalari hal qilinishi zarur
+* Soliqqa oid muammolar hal qilinishi zarur
+* Ishlab chiqarish va sanoatdagi muammolar hal qilinishi zargari
+* Infratuzatuvchilik va energetika masalalari hal qilinishi zarur
+
+4. Tavsiyalar
+
+Tavsiyalar:
+
+* Yer ajratish va undan foydalanish tartibini tartibga solish
+* Bojxona va logistika masalalarini hal qilish
+* Soliqqa oid muammollarni hal qilish
+* Ishlab chiqarish va sanoatdagi muammollarni hal qilish
+* Infratuzatuvchilik va energetika masalalarini hal qilish
+
+5. Xulosa
+
+Hisobotda ko‘rilgan muammolar va tavsiyalar keltirilgan. Ushbu hisobot asosida tegishli chora-tadbirlar amalga oshirilishi tavsiya etiladi.
+
+
+============================================================
+GENERATION INFO
+============================================================
+Model: llama4:16x17b
+Model family: Llama
+Model size: 67 GB
+Model context limit: 10485760
+Transcript: transcripts/t1.txt
+
+Start time: 2026-06-03 20:16:17
+Finish time: 2026-06-03 20:16:52
+Total generation time: 0 min 35 sec
+
+Generated characters: 1347
+Characters per second: 37.89
+
+PROMPT / CONTEXT INFO
+Prompt characters: 19583
+Estimated prompt tokens: 6527
+Selected context size: 32768
+Max output tokens: 12000
+
+COMPUTE / HARDWARE INFO
+OS: Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39
+CPU: Cortex-X925
+Cortex-A725
+CPU physical cores: 20
+CPU logical cores: 20
+RAM total: 121.69 GB
+Disk total: 3754.97 GB
+Disk free before run: 846.66 GB
+GPU: NVIDIA GB10
+GPU memory total: 0 MB
+
+RESOURCE USAGE DURING GENERATION
+RAM used before run: 77.27 GB
+RAM used after run: 6.26 GB
+Average RAM used during run: 77.38 GB
+Peak RAM used during run: 77.48 GB
+
+GPU memory used before run: 0 MB
+GPU memory used after run: 0 MB
+Average GPU memory used during run: 0 MB
+Peak GPU memory used during run: 0 MB
+
+Average CPU usage during run: 6.27%
+Peak CPU usage during run: 7.00%
+
+Average GPU usage during run: 90.56%
+Peak GPU usage during run: 96.00%
+
+Average GPU power during run: 55.11 W
+Peak GPU power during run: 84.11 W
+
+OLLAMA SETTINGS
+Temperature: 0.1
+Top P: 0.8
+Keep alive: 0
+
+QUALITY WARNINGS
+Cyrillic detected: False
+Possible English report words detected: False

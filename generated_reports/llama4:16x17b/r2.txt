@@ -1,0 +1,81 @@
+Hisobot: O‘zbekiston Respublikasida sanoat va moliya sohalarida muammolarni hal qilish va takomillashtirish bo‘yicha
+
+Hisobotda quyidagi masalalar ko‘rib chiqildi:
+
+1. Sanoat sohasida:
+ * Ishlab chiqarish jarayonida muammolar va takliflar.
+ * Sanoat korxonalarining moliyaviy holati.
+ * Ishlab chiqarish jarayonida muammolarni hal qilish bo‘yicha takliflar.
+
+2. Moliya sohasida:
+ * Moliya tizimi va uning rivojlanishi.
+ * Moliya institutlarining roli.
+ * Moliya tizimini takomillashtirish bo‘yicha takliflar.
+
+3. Sanoat va moliya sohalarida muammolarni hal qilish bo‘yicha takliflar:
+ * Sanoat korxonalarining moliyaviy holatini yaxshilash.
+ * Moliya tizimini takomillashtirish.
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘yicha takliflar.
+
+4. Xulosa:
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+5. Tavsiya:
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+ * Sanoat va moliya sohalarida muhammlarning hal qilinishi.
+
+6. Xulosa:
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+ * Sanoat va molia sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+7. Tavsilot:
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+ * Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi takliflar keltirilgan:
+
+* Sanoat korxonalarining moliyaviy holatini yaxshilash.
+* Moliya tizimini takomillashtirish.
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi xulosa keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi tavsiya keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi takliflar keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi xulosa keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi tavsiya keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi takliflar keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi xulosa keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi tavsiya keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi takliflar keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal qilish bo‘ycha takliflar.
+
+Hisobotda quyidagi xulosa keltirilgan:
+
+* Sanoat va moliya sohalarida muammolarni hal

@@ -1,0 +1,65 @@
+
+
+
+============================================================
+GENERATION INFO
+============================================================
+Model: gpt-oss:20b
+Model family: Unknown
+Model size: Unknown GB
+Model context limit: 131072
+Transcript: transcripts/t2.txt
+
+Start time: 2026-06-04 11:18:00
+Finish time: 2026-06-04 11:22:03
+Total generation time: 4 min 2 sec
+
+Generated characters: 0
+Characters per second: 0.00
+
+PROMPT / CONTEXT INFO
+Prompt characters: 44176
+Estimated prompt tokens: 14725
+Selected context size: 32768
+Max output tokens: 12000
+
+COMPUTE / HARDWARE INFO
+OS: Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39
+CPU: Cortex-X925
+Cortex-A725
+CPU physical cores: 20
+CPU logical cores: 20
+RAM total: 121.69 GB
+Disk total: 3754.97 GB
+Disk free before run: 772.13 GB
+GPU: NVIDIA GB10
+GPU memory total: 0 MB
+
+RESOURCE USAGE DURING GENERATION
+RAM used before run: 9.07 GB
+RAM used after run: 8.99 GB
+Average RAM used during run: 24.02 GB
+Peak RAM used during run: 24.49 GB
+
+GPU memory used before run: 0 MB
+GPU memory used after run: 0 MB
+Average GPU memory used during run: 0 MB
+Peak GPU memory used during run: 0 MB
+
+Average CPU usage during run: 7.48%
+Peak CPU usage during run: 24.60%
+
+Average GPU usage during run: 91.73%
+Peak GPU usage during run: 95.00%
+
+Average GPU power during run: 40.98 W
+Peak GPU power during run: 81.41 W
+
+OLLAMA SETTINGS
+Temperature: 0.1
+Top P: 0.8
+Keep alive: 0
+
+QUALITY WARNINGS
+Cyrillic detected: False
+Possible English report words detected: False

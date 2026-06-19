@@ -1,0 +1,120 @@
+# Qisqacha umumiy xulosa
+Hukumat komissiyasining tadbirkorlar bilan ochiq muloqoti davomida yer uchastkalari, auksion muammolari, qurilish va ruxsatnomalar, bojxona va logistika, soliq, bank va moliyaviy masalalar, ishlab chiqarish va sanoat muammolari, energetika va infratuzilma bilan bog‘liq ko‘plab tizimli muammolar ko‘tarildi. Hukumat vakillari ko‘plab masalalar bo‘yicha qaror loyihalari tayyorlanayotganini, ayrim muammolar individual tartibda ko‘rib chiqilishini va yozma murojaatlar asosida protokollarga kiritilishini ma’lum qildi.
+
+# Yig‘ilishning umumiy tavsifi va konteksti
+Yer uchastkalari va auksion muammolari, qurilish va ruxsatnomalar, bojxona va logistika, soliq, bank va moliyaviy masalalar, ishlab chiqarish va sanoat muammolari, energetika va infratuzilma bilan bog‘liq ko‘plab tizimli muammolar muhokama qilindi. Mutasaddilar tadbirkorlarni savollarini ochiq berishga chaqirdi va har bir murojaat individual o‘rganilishini ta’kidladi.
+
+# Ko‘tarilgan masalalarning tizimlashtirilgan ro‘yxati
+1. Yer uchastkalari va auksion muammolari
+2. Qurilish va ruxsatnomalar
+3. Bojxona va logistika
+4. Soliq, bank va moliyaviy masalalar
+5. Ishlab chiqarish va sanoat muammolari
+6. Energetika va infratuzilma
+
+# Asosiy muammolarning batafsil tahlili
+Yer uchastkalari va auksion muammolari bo‘yicha, bir necha tadbirkorlar auksion orqali sanoat hududi sifatida olgan yerlar keyinchalik “yashil hudud”, boshqa toifa yoki bosh reja sababli foydalanishga yaroqsiz bo‘lib qolgani, qurilish va ishlab chiqarish boshlanmayotgani haqida murojaat qildi. Mutasaddilar bunday muammolar ko‘pligini, hukumat qarori loyihasi tayyorlanayotganini, har bir holat individual ko‘rib chiqilishini aytdi.
+
+# Tadbirkorlar va ishtirokchilar tomonidan bildirilgan taklif hamda talablar
+Tadbirkorlar kichik sanoat zonalari va industrial texnoparklarda qurilish uchun ruxsat, loyiha tasdiqlari, qo‘shimcha xarakteristikalar va gaz tarmog‘iga ulanish bo‘yicha muammolarni ko‘tardi. Ba’zi joylarda eski rahbariyat tomonidan yer ajratilgan bo‘lsa-da, yangi tartib sabab qurilish to‘xtagan.
+
+# Tezkor, o‘rta muddatli va tizimli chora-tadbirlar
+1. Tezkor chora-tadbirlar: 
+- Yer uchastkalari va auksion muammolari bo‘yicha har bir holat individual ko‘rib chiqilishi;
+- Bojxona tekshiruvlarini tezlashtirish.
+2. O‘rta muddatli chora-tadbirlar: 
+- Qurilish va ruxsatnomalar bo‘yicha qonun hujjatlarini takomillashtirish;
+- Soliq, bank va moliyaviy masalalar bo‘yicha normativ hujjatlarni ishlab chiqish.
+3. Tizimli chora-tadbirlar: 
+- Energetika va infratuzilma bilan bog‘liq muammolarni bartaraf etish;
+- Ishlab chiqarish va sanoat muammolarini hal qilish.
+
+# Mas’ul vazirlik va idoralar kesimidagi vazifalar
+1. Yer uchastkalari va auksion muammolari bo‘yicha mas’ul idoralar: 
+- Hukumat qarori loyihasi tayyorlash;
+- Har bir holat individual ko‘rib chiqish.
+2. Qurilish va ruxsatnomalar bo‘yicha mas’ul idoralar: 
+- Qonun hujjatlarini takomillashtirish;
+- Ruxsat berish jarayonlarini soddalashtirish.
+
+# Tizimli muammolar va xavf omillari
+1. Yer uchastkalari va auksion muammolari tizimli xavflari: 
+- Qonun hujjatlarining noaniqligi;
+- Iqtisodiy xavflar.
+2. Qurilish va ruxsatnomalar tizimli xavflari: 
+- Ruxsat berish jarayonlaridagi kechikishlar;
+- Institutsional xavflar.
+
+# Umumiy strategik xulosalar
+Yer uchastkalari, qurilish, bojxona, soliq va energetika bilan bog‘liq muammolar tizimli xavflarni keltirib chiqaradi. Hukumat komissiyasining tadbirkorlar bilan ochiq muloqoti davomida ko‘plab masalalar muhokama qilindi, biroq ularning hal qilinishi uchun qo‘shimcha choralar zarur.
+
+# Yakuniy aniq tavsiyalar
+1. Yer uchastkalari va auksion muammolari bo‘yicha har bir holat individual ko‘rib chiqilishi;
+2. Bojxona tekshiruvlarini tezlashtirish;
+3. Qurilish va ruxsatnomalar bo‘yicha qonun hujjatlarini takomillashtirish;
+4. Soliq, bank va moliyaviy masalalar bo‘yicha normativ hujjatlarni ishlab chiqish;
+5. Energetika va infratuzilma bilan bog‘liq muammolarni bartaraf etish.
+
+
+============================================================
+GENERATION INFO
+============================================================
+Model: llama3.3:70b
+Model family: Llama
+Model size: 42 GB
+Model context limit: 131072
+Transcript: transcripts/t1.txt
+
+Start time: 2026-06-03 15:55:19
+Finish time: 2026-06-03 16:02:00
+Total generation time: 6 min 41 sec
+
+Generated characters: 3964
+Characters per second: 9.86
+
+PROMPT / CONTEXT INFO
+Prompt characters: 19583
+Estimated prompt tokens: 6527
+Selected context size: 16384
+Max output tokens: 4000
+
+COMPUTE / HARDWARE INFO
+OS: Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39
+CPU: Cortex-X925
+Cortex-A725
+CPU physical cores: 20
+CPU logical cores: 20
+RAM total: 121.69 GB
+Disk total: 3754.97 GB
+Disk free before run: 846.66 GB
+GPU: NVIDIA GB10
+GPU memory total: 0 MB
+
+RESOURCE USAGE DURING GENERATION
+RAM used before run: 7.58 GB
+RAM used after run: 7.65 GB
+Average RAM used during run: 52.22 GB
+Peak RAM used during run: 54.18 GB
+
+GPU memory used before run: 0 MB
+GPU memory used after run: 0 MB
+Average GPU memory used during run: 0 MB
+Peak GPU memory used during run: 0 MB
+
+Average CPU usage during run: 6.97%
+Peak CPU usage during run: 10.30%
+
+Average GPU usage during run: 91.80%
+Peak GPU usage during run: 96.00%
+
+Average GPU power during run: 43.67 W
+Peak GPU power during run: 77.75 W
+
+OLLAMA SETTINGS
+Temperature: 0.1
+Top P: 0.8
+Keep alive: 0
+
+QUALITY WARNINGS
+Cyrillic detected: False
+Possible English report words detected: False
